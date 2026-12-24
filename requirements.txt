@@ -1,0 +1,18 @@
+# Web 框架与数据校验
+fastapi>=0.110
+uvicorn[standard]>=0.27
+pydantic>=2.6
+
+# 环境变量加载
+python-dotenv>=1.0
+
+# LLM：智谱 GLM 走 OpenAI 兼容接口，因此不需要 zhipuai SDK
+langchain-openai>=0.2
+langchain-core>=0.3
+
+# 状态图、checkpoint 与长期记忆 Store
+langgraph>=0.2.50
+langgraph-checkpoint-sqlite>=2.0
+
+# 可选：设置 LANGSMITH_TRACING=true 时启用链路追踪
+langsmith>=0.2
